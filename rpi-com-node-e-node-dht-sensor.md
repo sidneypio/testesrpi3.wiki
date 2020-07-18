@@ -15,8 +15,9 @@ v12.18.2
 # Instalando node-dht-sensor
 
 * referência: https://www.npmjs.com/package/node-dht-sensor
-
+```
 npm install node-dht-sensor
+``` 
 
 # Testando
 
